@@ -1,0 +1,3 @@
+taBOTie row 2026-11-27: one write, read-back, must-differ control.
+nonce 7f3a9c1e
+purpose: evidence row for a public write route with no account.
